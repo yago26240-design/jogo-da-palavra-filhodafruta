@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo Filho da Fruta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="screen show">
+        <div class="container welcome-container">
+            <h1>JOGO FILHO DA FRUTA</h1>
+            
+            <input type="text" id="playerName" placeholder="DIGITE SEU NOME, LENDA..." />
+
+            <p class="p-instrucao">O nível subiu. Analise as 10 charadas antes de encarar o desafio...</p>
+            
+            <div class="dicas-grid">
+                <div class="dica-card">
+                    <h3>Misteriosa 1</h3>
+                    <p>Guarda a gravidade na história e o veneno nos contos antigos.</p>
+                </div>
+                <div class="dica-card">
+                    <h3>Misteriosa 2</h3>
+                    <p>Nasce apontando para o chão, mas desafia a gravidade em busca do sol.</p>
+                </div>
+                <div class="dica-card">
+                    <h3>Misteriosa 3</h3>
+                    <p>Antes de ser fruta, era apenas uma árvore; seu nome batizou um matiz.</p>
+                </div>
+        
+
+            <button class="btn-primary" onclick="iniciarJogo()">IR PARA O JOGO</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

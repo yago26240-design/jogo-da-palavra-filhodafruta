@@ -1,0 +1,137 @@
+:root {
+    --bg-deep: #0f101a;
+    --bg-panel: #1a1c2e;
+    --primary-accent: #ff007f; 
+    --secondary-accent: #00e5ff; 
+    --text-main: #e0e0e0;
+    --text-highlight: #ffffff;
+    --shadow-primary: 0 0 15px var(--primary-accent);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-deep);
+    background-image: radial-gradient(circle at 50% -100%, var(--bg-deep), #000 70%), 
+                      radial-gradient(circle at 100% 100%, #1a0033, #000 60%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: var(--text-main);
+    overflow: hidden;
+}
+
+.screen {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: var(--bg-panel);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    width: 90%;
+    border: 2px solid var(--primary-accent);
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+}
+
+.welcome-container {
+    max-width: 800px;
+}
+
+.welcome-container h1 {
+    font-size: 44px;
+    color: var(--text-highlight);
+    text-shadow: var(--shadow-primary);
+    margin-bottom: 30px;
+}
+
+.p-instrucao {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #b0b0c5;
+}
+
+input#playerName {
+    width: 80%;
+    max-width: 400px;
+    padding: 15px 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border: 1px solid #ff007f77;
+    background-color: #ffffff0a;
+    color: var(--text-highlight);
+    font-size: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+input#playerName:focus {
+    border-color: var(--primary-accent);
+    box-shadow: 0 0 10px var(--primary-accent);
+    outline: none;
+}
+
+.dicas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.dica-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px dashed rgba(0, 229, 255, 0.3);
+    transition: all 0.3s;
+}
+
+.dica-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary-accent);
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.dica-card h3 {
+    font-size: 16px;
+    color: var(--secondary-accent);
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+}
+
+.dica-card p {
+    font-size: 15px;
+    color: var(--text-highlight);
+    margin: 0;
+    font-weight: 600;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-weight: 800;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary-accent);
+    color: #fff;
+    padding: 20px 40px;
+    font-size: 24px;
+    width: 800px;
+    box-shadow: var(--shadow-primary);
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    background-color: #ff3399;
+}
